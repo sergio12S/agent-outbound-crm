@@ -1,0 +1,25 @@
+Subject: A different control architecture for [Industry/Domain]
+Hi {name},
+
+{intro}
+
+Instead of treating [traditional industry approach], we are building [Company Name], a [brief description of product/technology].
+
+The core idea is [explain the unique mechanism, differentiator, or thesis].
+
+This matters because it enables:
+- [Benefit 1, e.g., 10x faster execution]
+- [Benefit 2, e.g., Zero setup latency]
+- [Benefit 3, e.g., Full local privacy]
+
+We have already completed our first [milestone, e.g., sandbox demo/prototype/pilot study] which you can view here: [Link to Demo]
+
+If this is in scope for your investing interests at [VC Firm Name], here is our short Pitch Deck: [Link to Pitch Deck]
+
+I would be glad to share a 10-minute demo.
+
+Best,
+
+[Your Name]
+[Your Email]
+[Your Website URL]

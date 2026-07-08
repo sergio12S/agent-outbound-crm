@@ -1,0 +1,18 @@
+Subject: Re: [Original Subject Line]
+Hi {name},
+
+{intro}
+
+What makes [Company Name] interesting is [explain a key differentiator, technical detail, or recent milestone].
+
+We are currently working on [next milestones, benchmarks, or goals] and just released a new update.
+
+Here is our short Pitch Deck: [Link to Pitch Deck]
+
+Happy to walk through the system live.
+
+Best,
+
+[Your Name]
+[Your Email]
+[Your Website URL]

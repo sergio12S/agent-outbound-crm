@@ -1,0 +1,21 @@
+Subject: [Company Name]: [Short tagline or value proposition]
+Hi {name},
+
+{intro}
+
+I am building [Company Name], a [one-sentence description of the product or technology].
+
+The core idea is [explain the unique angle, mechanism, or value proposition of your product].
+
+We've already accomplished [quick proof point or milestone, e.g., closed first customers, etc.].
+
+Here is our short Pitch Deck: [Link to Pitch Deck or Document]
+
+I would be glad to walk through the system live in 15-20 minutes.
+
+Best,
+
+[Your Name]
+[Your Title/Founder]
+[Your Email]
+[Your Website URL]

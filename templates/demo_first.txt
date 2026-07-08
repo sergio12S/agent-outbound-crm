@@ -1,0 +1,23 @@
+Subject: [Company Name]: [Engaging tagline, e.g., Real-time control engine]
+Hi {name},
+
+{intro}
+
+I'm working on [Company Name], a [brief description of what it is].
+
+Since a demonstration speaks louder than words, here is a quick video of the product in action:
+👉 [Link to Video, e.g., YouTube or Loom]
+
+We also have a live demo or website here:
+👉 [Link to Live Demo]
+
+If you'd like to see the architecture or discuss our progress, you can check out our deck:
+👉 [Link to Pitch Deck]
+
+Would love to hop on a 15-minute call if this fits your thesis.
+
+Best,
+
+[Your Name]
+[Your Email]
+[Your Website URL]
